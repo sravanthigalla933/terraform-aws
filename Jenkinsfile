@@ -84,8 +84,6 @@ pipeline {
             echo 'Terraform pipeline failed!'
         }
 
-        always {
-            deleteDir()
+   
         }
     }
-}
